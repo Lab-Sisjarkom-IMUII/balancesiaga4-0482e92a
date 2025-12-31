@@ -1,11 +1,11 @@
 {
-  "name": "balancesiaga",
+  "name": "BalanceSiaga",
   "framework": "react",
   "language": "typescript",
   "buildCommand": "vite build",
   "startCommand": "npm run dev",
-  "domain": "balancesiaga",
+  "domain": "balancesiaga4",
   "email": "21523071@students.uii.ac.id",
-  "secretKey": "imuii_ee643b9a3f7c10e7e02022d212ae36c1e0c6fb8f988cf2a7b2e341a038d64514",
-  "repoUrl": "https://github.com/Lab-Sisjarkom-IMUII/balancesiaga-55f42744.git"
+  "secretKey": "imuii_9d3962fb9f7a4b6acbb74cd7f6afd03b740ae3733ccdb5069dfa2b07d09d4724",
+  "repoUrl": "https://github.com/Lab-Sisjarkom-IMUII/balancesiaga4-0482e92a.git"
 }
